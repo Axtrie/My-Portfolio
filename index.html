@@ -1,0 +1,1415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AXTRIE — Portfolio</title>
+<style>
+html, body { width:100%; height:100%; margin:0; overflow:hidden; }
+.page-frame { display:block; width:100%; height:100%; border:0; }
+.page-frame[hidden] { display:none; }
+</style>
+</head>
+<body>
+<iframe class="page-frame" id="frame-index" title="index" data-page="index" srcdoc="&lt;!DOCTYPE html&gt;
+&lt;!DOCTYPE html&gt;
+
+&lt;html class=&quot;page-index&quot; lang=&quot;en&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;/&gt;
+&lt;meta content=&quot;width=device-width, initial-scale=1.0&quot; name=&quot;viewport&quot;/&gt;
+&lt;title&gt;AXTRIE — Web3 Landing Page&lt;/title&gt;
+&lt;link href=&quot;images/white-a.jpg&quot; rel=&quot;icon&quot; type=&quot;image/png&quot;/&gt;
+&lt;link href=&quot;images/white-a.jpg&quot; rel=&quot;apple-touch-icon&quot;/&gt;
+&lt;script src=&quot;https://cdn.tailwindcss.com&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;tailwind-config.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;script.js&quot;&gt;&lt;/script&gt;
+
+
+&lt;link href=&quot;styles.css&quot; rel=&quot;stylesheet&quot;/&gt;&lt;/head&gt;
+&lt;body class=&quot;bg-canvas text-charcoal font-sans h-screen flex flex-col overflow-hidden antialiased selection:bg-brandRed selection:text-white&quot;&gt;
+&lt;header class=&quot;w-full border-b border-black/10 bg-canvas/80 backdrop-blur-md sticky top-0 z-50 transition-all&quot;&gt;
+&lt;div class=&quot;max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between&quot;&gt;
+&lt;div class=&quot;flex items-center space-x-3&quot;&gt;
+&lt;a class=&quot;block group&quot; href=&quot;index.html&quot;&gt;
+&lt;img alt=&quot;AXTRIE Logo&quot; class=&quot;h-9 w-auto object-contain transition-transform group-hover:scale-105&quot; src=&quot;images/home-logo.png&quot;/&gt;
+&lt;/a&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex items-center space-x-4 sm:space-x-6&quot;&gt;
+&lt;div class=&quot;flex items-center space-x-4 text-charcoal/70&quot;&gt;
+&lt;a aria-label=&quot;Discord&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://discord.gg/uB8UTDSxK&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;
+&lt;path d=&quot;M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z&quot;&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/a&gt;
+&lt;a aria-label=&quot;GitHub&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://github.com/Axtrie&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;
+&lt;path d=&quot;M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z&quot;&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/a&gt;
+&lt;a aria-label=&quot;X (Twitter)&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://x.com/Axtchriss&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;
+&lt;path d=&quot;M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z&quot;&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/a&gt;
+&lt;a aria-label=&quot;Facebook&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://www.facebook.com/achannni&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;
+&lt;path d=&quot;M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z&quot;&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/a&gt;
+&lt;a aria-label=&quot;LinkedIn&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://www.linkedin.com/in/christian-violanda-451211453/&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;
+&lt;path d=&quot;M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z&quot;&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/a&gt;
+&lt;/div&gt;
+&lt;a class=&quot;bg-brandRed hover:bg-brandRedHover text-white font-bold text-xs tracking-widest uppercase px-5 py-2.5 rounded-none transition-all shadow-sm active:scale-95 inline-block&quot; href=&quot;https://mail.google.com/mail/?view=cm&amp;amp;fs=1&amp;amp;to=christianviolanda23@gmail.com&amp;amp;su=Portfolio%20Inquiry&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;
+          CONNECT
+        &lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/header&gt;
+&lt;main class=&quot;flex-1 relative flex items-center justify-center min-h-0 min-w-0 px-4 py-2 overflow-hidden&quot;&gt;
+&lt;div class=&quot;relative w-full max-w-7xl h-full flex items-center justify-center overflow-hidden&quot;&gt;
+&lt;img alt=&quot;AXTRIE Hero Background&quot; class=&quot;absolute inset-0 w-full h-full object-contain object-center z-0&quot; src=&quot;images/axtrie-bg.png&quot;/&gt;
+&lt;/div&gt;
+&lt;/main&gt;
+&lt;div class=&quot;audio-widget fixed bottom-6 left-6 z-40&quot;&gt;
+&lt;div class=&quot;bg-charcoal text-white backdrop-blur-md px-4 py-3 flex items-center gap-3 shadow-xl border border-white/10 rounded-full&quot;&gt;
+&lt;div class=&quot;flex items-end space-x-0.5 h-3&quot; id=&quot;audioBars&quot;&gt;
+&lt;span class=&quot;w-1 bg-brandRed h-full animate-wave&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;w-1 bg-brandRed h-2/3 animate-wave wave-delay-1&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;w-1 bg-brandRed h-4/5 animate-wave wave-delay-2&quot;&gt;&lt;/span&gt;
+&lt;/div&gt;
+&lt;span class=&quot;text-[10px] font-mono tracking-widest uppercase text-white/80 whitespace-nowrap&quot;&gt;AUDIO // BGM&lt;/span&gt;
+&lt;button aria-label=&quot;Pause Audio&quot; class=&quot;text-white/70 hover:text-white transition-colors&quot; id=&quot;audioToggle&quot; title=&quot;Play / Pause&quot; type=&quot;button&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; id=&quot;audioIcon&quot; viewbox=&quot;0 0 24 24&quot;&gt;
+&lt;path d=&quot;M6 4h4v16H6zM14 4h4v16h-4z&quot;&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/button&gt;
+&lt;div class=&quot;h-5 w-px bg-white/20&quot;&gt;&lt;/div&gt;
+&lt;button aria-label=&quot;Mute Volume&quot; class=&quot;text-white/70 hover:text-brandRed transition-colors&quot; id=&quot;volumeToggle&quot; title=&quot;Mute / Unmute&quot; type=&quot;button&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; id=&quot;volumeIcon&quot; viewbox=&quot;0 0 24 24&quot;&gt;
+&lt;path d=&quot;M3 9v6h4l5 4V5L7 9H3zm13.5 3a3.5 3.5 0 0 0-2-3.16v6.32a3.5 3.5 0 0 0 2-3.16zm-2-8.77v2.06a7 7 0 0 1 0 13.42v2.06a9 9 0 0 0 0-17.54z&quot;&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/button&gt;
+&lt;input aria-label=&quot;Music volume&quot; class=&quot;w-16 sm:w-24 h-1 accent-red-500 cursor-pointer&quot; id=&quot;volumeSlider&quot; max=&quot;100&quot; min=&quot;0&quot; title=&quot;Adjust Volume&quot; type=&quot;range&quot; value=&quot;50&quot;/&gt;
+&lt;span class=&quot;text-[9px] font-mono text-white/60 w-7 text-right&quot; id=&quot;volumeValue&quot;&gt;50%&lt;/span&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;profile-widget fixed bottom-6 right-6 z-40 max-w-xs sm:max-w-sm&quot;&gt;
+&lt;div class=&quot;bg-brandRed text-white p-3.5 shadow-2xl flex items-center space-x-4 border border-brandRedHover&quot;&gt;
+&lt;div class=&quot;w-12 h-12 flex-shrink-0 bg-black overflow-hidden border border-white/20&quot;&gt;
+&lt;img alt=&quot;Teaser Thumbnail&quot; class=&quot;w-full h-full object-cover&quot; src=&quot;images/red-a.jpg&quot;/&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex-grow flex items-center justify-between space-x-3&quot;&gt;
+&lt;div&gt;
+&lt;span class=&quot;block text-[9px] font-mono tracking-widest text-white/80 uppercase&quot;&gt;PORTFOLIO&lt;/span&gt;
+&lt;p class=&quot;text-xs font-black tracking-wider uppercase text-white leading-tight&quot;&gt;DEVELOPER PROFILE&lt;/p&gt;
+&lt;/div&gt;
+&lt;a class=&quot;bg-white text-brandRed hover:bg-charcoal hover:text-white font-extrabold text-[11px] tracking-widest uppercase px-4 py-2 transition-colors flex-shrink-0&quot; href=&quot;profile.html&quot;&gt;
+          EXPLORE
+        &lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;audio id=&quot;siteAudio&quot; loop=&quot;&quot; preload=&quot;auto&quot; src=&quot;audio/hush.mp3&quot;&gt;&lt;/audio&gt;
+&lt;script&gt;
+    const audio = document.getElementById(&quot;siteAudio&quot;);
+    const toggle = document.getElementById(&quot;audioToggle&quot;);
+    const icon = document.getElementById(&quot;audioIcon&quot;);
+    const audioBars = document.getElementById(&quot;audioBars&quot;);
+
+    const volumeToggle = document.getElementById(&quot;volumeToggle&quot;);
+    const volumeIcon = document.getElementById(&quot;volumeIcon&quot;);
+    const volumeSlider = document.getElementById(&quot;volumeSlider&quot;);
+    const volumeValue = document.getElementById(&quot;volumeValue&quot;);
+
+    const STORAGE_KEY = &quot;axtrie_music_state&quot;;
+
+    let savedState = {};
+
+    try {
+      savedState = JSON.parse(sessionStorage.getItem(STORAGE_KEY) || &quot;{}&quot;);
+    } catch (error) {}
+
+    let previousVolume = Math.min(
+      0.1,
+      Math.max(0, savedState.previousVolume ?? savedState.volume ?? 0.05)
+    );
+
+    audio.volume = Math.min(
+      0.1,
+      Math.max(0, savedState.volume ?? 0.05)
+    );
+
+    audio.muted = savedState.muted ?? false;
+    audio.loop = true;
+
+    function saveAudioState() {
+      try {
+        sessionStorage.setItem(STORAGE_KEY, JSON.stringify({
+          time: audio.currentTime,
+          volume: audio.volume,
+          muted: audio.muted,
+          previousVolume
+        }));
+      } catch (error) {}
+    }
+
+    function updateVolumeUI() {
+      const volume = Math.round(audio.volume * 1000);
+
+      volumeSlider.value = volume;
+      volumeValue.textContent = volume + &quot;%&quot;;
+
+      if (audio.muted || audio.volume === 0) {
+        volumeIcon.innerHTML = &#x27;&lt;path d=&quot;M3 9v6h4l5 4V5L7 9H3zm13.59 0L15.17 10.4 17.77 13l-2.6 2.6 1.42 1.4 2.6-2.59 2.6 2.59 1.41-1.4-2.59-2.6 2.59-2.6-1.41-1.4-2.6 2.59-2.6-2.59z&quot;/&gt;&#x27;;
+        volumeToggle.setAttribute(&quot;aria-label&quot;, &quot;Unmute Volume&quot;);
+        volumeToggle.title = &quot;Unmute&quot;;
+      } else {
+        volumeIcon.innerHTML = &#x27;&lt;path d=&quot;M3 9v6h4l5 4V5L7 9H3zm13.5 3a3.5 3.5 0 0 0-2-3.16v6.32a3.5 3.5 0 0 0 2-3.16zm-2-8.77v2.06a7 7 0 0 1 0 13.42v2.06a9 9 0 0 0 0-17.54z&quot;/&gt;&#x27;;
+        volumeToggle.setAttribute(&quot;aria-label&quot;, &quot;Mute Volume&quot;);
+        volumeToggle.title = &quot;Mute&quot;;
+      }
+    }
+
+    function updateAudioUI() {
+      const playing = !audio.paused;
+
+      toggle.setAttribute(&quot;aria-label&quot;, playing ? &quot;Pause Audio&quot; : &quot;Play Audio&quot;);
+
+      if (playing) {
+        icon.innerHTML = &#x27;&lt;path d=&quot;M6 4h4v16H6zM14 4h4v16h-4z&quot;/&gt;&#x27;;
+        audioBars.style.opacity = &quot;1&quot;;
+      } else {
+        icon.innerHTML = &#x27;&lt;path d=&quot;M5 3.5v17l15-8.5-15-8.5z&quot;/&gt;&#x27;;
+        audioBars.style.opacity = &quot;0.3&quot;;
+      }
+
+      updateVolumeUI();
+      saveAudioState();
+    }
+
+    async function startMusic() {
+      try {
+        await audio.play();
+      } catch (error) {
+        console.log(&quot;Autoplay blocked by browser:&quot;, error);
+      }
+
+      updateAudioUI();
+    }
+
+    audio.addEventListener(&quot;loadedmetadata&quot;, () =&gt; {
+      if (
+        Number.isFinite(audio.duration) &amp;&amp;
+        savedState.time &gt; 0 &amp;&amp;
+        savedState.time &lt; audio.duration
+      ) {
+        audio.currentTime = savedState.time;
+      }
+
+      startMusic();
+    }, { once: true });
+
+    audio.addEventListener(&quot;error&quot;, () =&gt; {
+      console.error(&quot;Unable to load audio/hush.mp3&quot;);
+    });
+
+    toggle.addEventListener(&quot;click&quot;, async () =&gt; {
+      if (audio.paused) {
+        await startMusic();
+      } else {
+        audio.pause();
+      }
+
+      updateAudioUI();
+    });
+
+    volumeSlider.addEventListener(&quot;input&quot;, () =&gt; {
+      const sliderValue = Number(volumeSlider.value) / 100;
+
+      audio.volume = sliderValue * 0.1;
+      audio.muted = sliderValue === 0;
+
+      if (audio.volume &gt; 0) {
+        previousVolume = audio.volume;
+      }
+
+      updateVolumeUI();
+      saveAudioState();
+    });
+
+    volumeToggle.addEventListener(&quot;click&quot;, () =&gt; {
+      if (audio.muted || audio.volume === 0) {
+        audio.muted = false;
+        audio.volume = previousVolume &gt; 0 ? previousVolume : 0.05;
+      } else {
+        previousVolume = audio.volume;
+        audio.muted = true;
+      }
+
+      updateVolumeUI();
+      saveAudioState();
+    });
+
+    audio.addEventListener(&quot;play&quot;, updateAudioUI);
+    audio.addEventListener(&quot;pause&quot;, updateAudioUI);
+    audio.addEventListener(&quot;volumechange&quot;, updateVolumeUI);
+    audio.addEventListener(&quot;timeupdate&quot;, saveAudioState);
+
+    window.addEventListener(&quot;pagehide&quot;, saveAudioState);
+
+    document.addEventListener(&quot;visibilitychange&quot;, () =&gt; {
+      if (!document.hidden &amp;&amp; audio.paused) {
+        startMusic();
+      }
+    });
+
+    document.addEventListener(&quot;click&quot;, () =&gt; {
+      if (audio.paused) {
+        startMusic();
+      }
+    }, { once: true });
+
+    updateAudioUI();
+    audio.load();
+    startMusic();
+  &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;" ></iframe>
+<iframe class="page-frame" id="frame-profile" title="profile" data-page="profile" srcdoc="&lt;!DOCTYPE html&gt;
+
+&lt;!DOCTYPE html&gt;
+
+&lt;html class=&quot;page-profile&quot; lang=&quot;en&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;/&gt;
+&lt;meta content=&quot;width=device-width, initial-scale=1.0&quot; name=&quot;viewport&quot;/&gt;
+&lt;title&gt;AXTRIE — Profile&lt;/title&gt;
+&lt;script src=&quot;https://cdn.tailwindcss.com&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;tailwind-config.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;script.js&quot;&gt;&lt;/script&gt;
+
+
+&lt;link href=&quot;styles.css&quot; rel=&quot;stylesheet&quot;/&gt;&lt;/head&gt;
+&lt;body class=&quot;bg-canvas text-charcoal font-sans h-screen w-screen flex flex-col overflow-hidden antialiased selection:bg-brandRed selection:text-white&quot;&gt;
+&lt;header class=&quot;w-full border-b border-black/10 bg-canvas/80 backdrop-blur-md sticky top-0 z-50 transition-all&quot;&gt;
+&lt;div class=&quot;max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between&quot;&gt;
+&lt;div class=&quot;flex items-center space-x-3&quot;&gt;
+&lt;a class=&quot;block group&quot; href=&quot;index.html&quot;&gt;
+&lt;img alt=&quot;AXTRIE Logo&quot; class=&quot;h-9 w-auto object-contain transition-transform group-hover:scale-105&quot; src=&quot;images/home-logo.png&quot;/&gt;
+&lt;/a&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex items-center space-x-4 sm:space-x-6&quot;&gt;
+&lt;div class=&quot;flex items-center space-x-4 text-charcoal/70&quot;&gt;
+&lt;a aria-label=&quot;Discord&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://discord.gg/uB8UTDSxK&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;
+&lt;/a&gt;
+&lt;a aria-label=&quot;GitHub&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://github.com/Axtrie&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;
+&lt;/a&gt;
+&lt;a aria-label=&quot;X (Twitter)&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://x.com/Axtchriss&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;
+&lt;/a&gt;
+&lt;a aria-label=&quot;Facebook&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://www.facebook.com/achannni&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;
+&lt;/a&gt;
+&lt;a aria-label=&quot;LinkedIn&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://www.linkedin.com/in/christian-violanda-451211453/&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;
+&lt;/a&gt;
+&lt;/div&gt;
+&lt;a class=&quot;bg-brandRed hover:bg-brandRedHover text-white font-bold text-xs tracking-widest uppercase px-5 py-2.5 rounded-none transition-all shadow-sm active:scale-95 inline-block&quot; href=&quot;https://mail.google.com/mail/?view=cm&amp;amp;fs=1&amp;amp;to=christianviolanda23@gmail.com&amp;amp;su=Portfolio%20Inquiry&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;
+              CONNECT
+            &lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/header&gt;
+&lt;main class=&quot;w-full h-screen min-h-0 grid grid-cols-6 gap-0 overflow-hidden&quot;&gt;
+&lt;a class=&quot;profile-card group relative h-full min-h-0 rounded-none overflow-hidden bg-charcoal border-r border-black/15 block cursor-pointer&quot; href=&quot;index.html&quot;&gt;
+&lt;img alt=&quot;Home&quot; class=&quot;profile-img absolute inset-0 w-full h-full object-cover transition-all duration-500 group-hover:scale-105&quot; src=&quot;images/red-a2.jpg&quot;&gt;
+&lt;div class=&quot;profile-overlay absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300&quot;&gt;&lt;/div&gt;
+&lt;div class=&quot;profile-info absolute bottom-0 inset-x-0 p-5 flex flex-col justify-end opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300 ease-out&quot;&gt;
+&lt;span class=&quot;text-[10px] font-mono tracking-widest text-brandRed uppercase mb-1&quot;&gt;01&lt;/span&gt;
+&lt;h2 class=&quot;text-lg font-black text-white uppercase tracking-wider&quot;&gt;Home&lt;/h2&gt;
+&lt;/div&gt;
+&lt;/img&gt;&lt;/a&gt;
+&lt;a class=&quot;profile-card group relative h-full min-h-0 rounded-none overflow-hidden bg-charcoal border-r border-black/15 block cursor-pointer&quot; href=&quot;about-me.html&quot;&gt;
+&lt;img alt=&quot;About Me&quot; class=&quot;profile-img absolute inset-0 w-full h-full object-cover transition-all duration-500 group-hover:scale-105&quot; src=&quot;images/red-x.jpg&quot;/&gt;
+&lt;div class=&quot;profile-overlay absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300&quot;&gt;&lt;/div&gt;
+&lt;div class=&quot;profile-info absolute bottom-0 inset-x-0 p-5 flex flex-col justify-end opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300 ease-out&quot;&gt;
+&lt;span class=&quot;text-[10px] font-mono tracking-widest text-brandRed uppercase mb-1&quot;&gt;02&lt;/span&gt;
+&lt;h2 class=&quot;text-lg font-black text-white uppercase tracking-wider&quot;&gt;About Me&lt;/h2&gt;
+&lt;/div&gt;
+&lt;/a&gt;
+&lt;a class=&quot;profile-card group relative h-full min-h-0 rounded-none overflow-hidden bg-charcoal border-r border-black/15 block cursor-pointer&quot; href=&quot;skills.html&quot;&gt;
+&lt;img alt=&quot;Skills&quot; class=&quot;profile-img absolute inset-0 w-full h-full object-cover transition-all duration-500 group-hover:scale-105&quot; src=&quot;images/red-t.jpg&quot;/&gt;
+&lt;div class=&quot;profile-overlay absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300&quot;&gt;&lt;/div&gt;
+&lt;div class=&quot;profile-info absolute bottom-0 inset-x-0 p-5 flex flex-col justify-end opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300 ease-out&quot;&gt;
+&lt;span class=&quot;text-[10px] font-mono tracking-widest text-brandRed uppercase mb-1&quot;&gt;03&lt;/span&gt;
+&lt;h2 class=&quot;text-lg font-black text-white uppercase tracking-wider&quot;&gt;Skills&lt;/h2&gt;
+&lt;/div&gt;
+&lt;/a&gt;
+&lt;a class=&quot;profile-card group relative h-full min-h-0 rounded-none overflow-hidden bg-charcoal border-r border-black/15 block cursor-pointer&quot; href=&quot;projects.html&quot;&gt;
+&lt;img alt=&quot;Projects&quot; class=&quot;profile-img absolute inset-0 w-full h-full object-cover transition-all duration-500 group-hover:scale-105&quot; src=&quot;images/red-r.jpg&quot;/&gt;
+&lt;div class=&quot;profile-overlay absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300&quot;&gt;&lt;/div&gt;
+&lt;div class=&quot;profile-info absolute bottom-0 inset-x-0 p-5 flex flex-col justify-end opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300 ease-out&quot;&gt;
+&lt;span class=&quot;text-[10px] font-mono tracking-widest text-brandRed uppercase mb-1&quot;&gt;04&lt;/span&gt;
+&lt;h2 class=&quot;text-lg font-black text-white uppercase tracking-wider&quot;&gt;Projects&lt;/h2&gt;
+&lt;/div&gt;
+&lt;/a&gt;
+&lt;a class=&quot;profile-card group relative h-full min-h-0 rounded-none overflow-hidden bg-charcoal border-r border-black/15 block cursor-pointer&quot; href=&quot;experience.html&quot;&gt;
+&lt;img alt=&quot;Experience&quot; class=&quot;profile-img absolute inset-0 w-full h-full object-cover transition-all duration-500 group-hover:scale-105&quot; src=&quot;images/red-i.jpg&quot;/&gt;
+&lt;div class=&quot;profile-overlay absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300&quot;&gt;&lt;/div&gt;
+&lt;div class=&quot;profile-info absolute bottom-0 inset-x-0 p-5 flex flex-col justify-end opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300 ease-out&quot;&gt;
+&lt;span class=&quot;text-[10px] font-mono tracking-widest text-brandRed uppercase mb-1&quot;&gt;05&lt;/span&gt;
+&lt;h2 class=&quot;text-lg font-black text-white uppercase tracking-wider&quot;&gt;Experience&lt;/h2&gt;
+&lt;/div&gt;
+&lt;/a&gt;
+&lt;a class=&quot;profile-card group relative h-full min-h-0 rounded-none overflow-hidden bg-charcoal block cursor-pointer&quot; href=&quot;contact.html&quot;&gt;
+&lt;img alt=&quot;Contact&quot; class=&quot;profile-img absolute inset-0 w-full h-full object-cover transition-all duration-500 group-hover:scale-105&quot; src=&quot;images/red-e.jpg&quot;/&gt;
+&lt;div class=&quot;profile-overlay absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300&quot;&gt;&lt;/div&gt;
+&lt;div class=&quot;profile-info absolute bottom-0 inset-x-0 p-5 flex flex-col justify-end opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300 ease-out&quot;&gt;
+&lt;span class=&quot;text-[10px] font-mono tracking-widest text-brandRed uppercase mb-1&quot;&gt;06&lt;/span&gt;
+&lt;h2 class=&quot;text-lg font-black text-white uppercase tracking-wider&quot;&gt;Contact&lt;/h2&gt;
+&lt;/div&gt;
+&lt;/a&gt;
+&lt;/main&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+" hidden></iframe>
+<iframe class="page-frame" id="frame-about-me" title="about-me" data-page="about-me" srcdoc="&lt;!DOCTYPE html&gt;
+
+&lt;!DOCTYPE html&gt;
+
+&lt;html class=&quot;page-about-me&quot; lang=&quot;en&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;/&gt;
+&lt;meta content=&quot;width=device-width, initial-scale=1.0&quot; name=&quot;viewport&quot;/&gt;
+&lt;title&gt;AXTRIE — Profile&lt;/title&gt;
+&lt;link href=&quot;images/white-a.jpg&quot; rel=&quot;icon&quot; type=&quot;image/png&quot;/&gt;
+&lt;link href=&quot;images/white-a.jpg&quot; rel=&quot;apple-touch-icon&quot;/&gt;
+&lt;script src=&quot;https://cdn.tailwindcss.com&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;tailwind-config.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;script.js&quot;&gt;&lt;/script&gt;
+
+
+
+&lt;link href=&quot;styles.css&quot; rel=&quot;stylesheet&quot;/&gt;&lt;/head&gt;
+&lt;body class=&quot;bg-canvas text-charcoal font-sans h-screen flex flex-col overflow-hidden antialiased selection:bg-brandRed selection:text-white&quot;&gt;
+&lt;header class=&quot;w-full border-b border-black/10 bg-canvas/80 backdrop-blur-md sticky top-0 z-50 transition-all&quot;&gt;
+&lt;div class=&quot;max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between&quot;&gt;
+&lt;div class=&quot;flex items-center space-x-3&quot;&gt;
+&lt;a class=&quot;block group&quot; href=&quot;index.html&quot;&gt;
+&lt;img alt=&quot;AXTRIE Logo&quot; class=&quot;h-9 w-auto object-contain transition-transform group-hover:scale-105&quot; src=&quot;images/home-logo.png&quot;/&gt;
+&lt;/a&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex items-center space-x-4 sm:space-x-6&quot;&gt;
+&lt;div class=&quot;flex items-center space-x-4 text-charcoal/70&quot;&gt;
+&lt;a aria-label=&quot;Discord&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://discord.gg/uB8UTDSxK&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;
+&lt;/a&gt;
+&lt;a aria-label=&quot;GitHub&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://github.com/Axtrie&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;
+&lt;/a&gt;
+&lt;a aria-label=&quot;X (Twitter)&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://x.com/Axtchriss&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;
+&lt;/a&gt;
+&lt;a aria-label=&quot;Facebook&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://www.facebook.com/achannni&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;
+&lt;/a&gt;
+&lt;a aria-label=&quot;LinkedIn&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://www.linkedin.com/in/christian-violanda-451211453/&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;
+&lt;/a&gt;
+&lt;/div&gt;
+&lt;a class=&quot;bg-brandRed hover:bg-brandRedHover text-white font-bold text-xs tracking-widest uppercase px-5 py-2.5 rounded-none transition-all shadow-sm active:scale-95 inline-block&quot; href=&quot;https://mail.google.com/mail/?view=cm&amp;amp;fs=1&amp;amp;to=christianviolanda23@gmail.com&amp;amp;su=Portfolio%20Inquiry&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;
+              CONNECT
+            &lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/header&gt;
+&lt;main class=&quot;flex-1 relative flex items-center justify-center min-h-0 min-w-0 px-5 sm:px-8 lg:px-12 overflow-hidden&quot;&gt;
+&lt;div class=&quot;profile-layout relative z-10 w-full max-w-7xl h-full flex items-center justify-between gap-12 mx-auto&quot;&gt;
+&lt;div class=&quot;profile-content flex-1 min-w-0&quot;&gt;
+&lt;div class=&quot;flex items-center gap-3 mb-7&quot;&gt;
+&lt;span class=&quot;w-8 h-[2px] bg-brandRed&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;text-[11px] font-bold tracking-[0.3em] uppercase text-charcoal/60&quot;&gt;
+            PERSONAL PORTFOLIO
+          &lt;/span&gt;
+&lt;/div&gt;
+&lt;p class=&quot;text-xs sm:text-sm font-semibold tracking-[0.35em] uppercase text-charcoal/60 mb-4&quot;&gt;
+          HELLO, I&#x27;M
+        &lt;/p&gt;
+&lt;h1 class=&quot;profile-name text-6xl sm:text-7xl lg:text-[100px] uppercase&quot;&gt;
+          CHRISTIAN&lt;br/&gt;
+&lt;span class=&quot;text-brandRed&quot;&gt;VIOLANDA.&lt;/span&gt;
+&lt;/h1&gt;
+&lt;div class=&quot;flex items-center gap-3 mt-7 mb-5&quot;&gt;
+&lt;span class=&quot;w-2 h-2 rounded-full bg-brandRed animate-pulse&quot;&gt;&lt;/span&gt;
+&lt;p class=&quot;text-xs sm:text-sm font-bold tracking-[0.2em] uppercase&quot;&gt;
+            ALSO KNOWN AS AXTRIE
+          &lt;/p&gt;
+&lt;/div&gt;
+&lt;p class=&quot;profile-description max-w-xl text-sm sm:text-base text-charcoal/70 leading-relaxed&quot;&gt;
+          An Information Technology student, aspiring developer, and creative individual passionate about technology, programming, and building digital experiences.
+        &lt;/p&gt;
+&lt;p class=&quot;max-w-xl text-xs sm:text-sm text-charcoal/50 leading-relaxed mt-3&quot;&gt;
+          Always learning, experimenting, and turning ideas into something meaningful.
+        &lt;/p&gt;
+&lt;div class=&quot;profile-buttons flex flex-wrap items-center gap-4 mt-9&quot;&gt;
+&lt;a class=&quot;bg-brandRed hover:bg-brandRedHover text-white font-bold text-[11px] tracking-widest uppercase px-6 py-3.5 transition-all shadow-md active:scale-95&quot; href=&quot;about-me.html&quot;&gt;
+            CONTACT &lt;span class=&quot;ml-3&quot;&gt;↗&lt;/span&gt;
+&lt;/a&gt;
+&lt;a class=&quot;border border-charcoal/30 hover:border-brandRed hover:text-brandRed text-charcoal font-bold text-[11px] tracking-widest uppercase px-6 py-3.5 transition-all&quot; href=&quot;projects.html&quot;&gt;
+            VIEW PROJECTS &lt;span class=&quot;ml-3&quot;&gt;↗&lt;/span&gt;
+&lt;/a&gt;
+&lt;/div&gt;
+&lt;div class=&quot;profile-meta flex flex-wrap items-center gap-8 mt-12 pt-6 border-t border-charcoal/15 max-w-xl&quot;&gt;
+&lt;div&gt;
+&lt;span class=&quot;block text-[9px] tracking-[0.2em] font-bold uppercase text-charcoal/40 mb-2&quot;&gt;
+              EDUCATION
+            &lt;/span&gt;
+&lt;p class=&quot;text-xs font-bold uppercase&quot;&gt;
+              BS INFORMATION TECHNOLOGY
+            &lt;/p&gt;
+&lt;/div&gt;
+&lt;div&gt;
+&lt;span class=&quot;block text-[9px] tracking-[0.2em] font-bold uppercase text-charcoal/40 mb-2&quot;&gt;
+              LOCATION
+            &lt;/span&gt;
+&lt;p class=&quot;text-xs font-bold uppercase&quot;&gt;
+              PHILIPPINES
+            &lt;/p&gt;
+&lt;/div&gt;
+&lt;div&gt;
+&lt;span class=&quot;block text-[9px] tracking-[0.2em] font-bold uppercase text-charcoal/40 mb-2&quot;&gt;
+              FOCUS
+            &lt;/span&gt;
+&lt;p class=&quot;text-xs font-bold uppercase&quot;&gt;
+              DEVELOPMENT &amp;amp; DESIGN
+            &lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;profile-photo relative flex-shrink-0 w-[320px] lg:w-[400px] h-[390px] lg:h-[480px]&quot;&gt;
+&lt;div class=&quot;absolute -top-4 -right-4 w-full h-full border-2 border-brandRed/70&quot;&gt;&lt;/div&gt;
+&lt;div class=&quot;relative w-full h-full overflow-hidden bg-charcoal shadow-2xl&quot;&gt;
+&lt;img alt=&quot;Christian Violanda — AXTRIE&quot; class=&quot;profile-image w-full h-full object-cover object-center&quot; src=&quot;images\chanchan.jpg&quot;/&gt;
+&lt;div class=&quot;absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent pointer-events-none&quot;&gt;&lt;/div&gt;
+&lt;div class=&quot;absolute bottom-5 left-5 right-5 flex items-end justify-between text-white&quot;&gt;
+&lt;div&gt;
+&lt;span class=&quot;block text-[9px] tracking-[0.25em] font-bold text-white/70 mb-1&quot;&gt;
+                CREATIVE IDENTITY
+              &lt;/span&gt;
+&lt;p class=&quot;text-2xl font-black tracking-wider uppercase&quot;&gt;
+                AXTRIE&lt;span class=&quot;text-brandRed&quot;&gt;.&lt;/span&gt;
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;span class=&quot;text-[10px] tracking-widest font-bold&quot;&gt;
+              01 / 06
+            &lt;/span&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/main&gt;
+&lt;div class=&quot;profile-widget fixed bottom-6 right-6 z-40 max-w-xs sm:max-w-sm&quot;&gt;
+&lt;div class=&quot;bg-brandRed text-white p-3.5 shadow-2xl flex items-center space-x-4 border border-brandRedHover&quot;&gt;
+&lt;div class=&quot;w-12 h-12 flex-shrink-0 bg-black overflow-hidden border border-white/20&quot;&gt;
+&lt;img alt=&quot;AXTRIE&quot; class=&quot;w-full h-full object-cover&quot; src=&quot;images/red-a.jpg&quot;/&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex-grow flex items-center justify-between space-x-3&quot;&gt;
+&lt;div&gt;
+&lt;span class=&quot;block text-[9px] font-mono tracking-widest text-white/80 uppercase&quot;&gt;
+            PORTFOLIO
+          &lt;/span&gt;
+&lt;p class=&quot;text-xs font-black tracking-wider uppercase text-white leading-tight&quot;&gt;
+            ABOUT THE DEVELOPER
+          &lt;/p&gt;
+&lt;/div&gt;
+&lt;a class=&quot;bg-white text-brandRed hover:bg-charcoal hover:text-white font-extrabold text-[11px] tracking-widest uppercase px-4 py-2 transition-colors flex-shrink-0&quot; href=&quot;profile.html&quot;&gt;
+          BACK
+        &lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;" hidden></iframe>
+<iframe class="page-frame" id="frame-projects" title="projects" data-page="projects" srcdoc="&lt;!DOCTYPE html&gt;
+
+&lt;!DOCTYPE html&gt;
+
+&lt;html class=&quot;page-projects&quot; lang=&quot;en&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;/&gt;
+&lt;meta content=&quot;width=device-width, initial-scale=1.0&quot; name=&quot;viewport&quot;/&gt;
+&lt;title&gt;AXTRIE — Projects&lt;/title&gt;
+&lt;link href=&quot;images/white-a.jpg&quot; rel=&quot;icon&quot; type=&quot;image/png&quot;/&gt;
+&lt;link href=&quot;images/white-a.jpg&quot; rel=&quot;apple-touch-icon&quot;/&gt;
+&lt;script src=&quot;https://cdn.tailwindcss.com&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;tailwind-config.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;script.js&quot;&gt;&lt;/script&gt;
+
+
+
+&lt;link href=&quot;styles.css&quot; rel=&quot;stylesheet&quot;/&gt;&lt;/head&gt;
+&lt;body class=&quot;bg-canvas text-charcoal font-sans h-screen flex flex-col overflow-hidden antialiased selection:bg-brandRed selection:text-white&quot;&gt;
+&lt;header class=&quot;w-full border-b border-black/10 bg-canvas/80 backdrop-blur-md sticky top-0 z-50&quot;&gt;
+&lt;div class=&quot;max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between&quot;&gt;
+&lt;a class=&quot;block group&quot; href=&quot;index.html&quot;&gt;
+&lt;img alt=&quot;AXTRIE Logo&quot; class=&quot;h-9 w-auto object-contain transition-transform group-hover:scale-105&quot; src=&quot;images/home-logo.png&quot;/&gt;
+&lt;/a&gt;
+&lt;div class=&quot;flex items-center space-x-4 sm:space-x-6&quot;&gt;
+&lt;div class=&quot;header-socials flex items-center space-x-4 text-charcoal/70&quot;&gt;
+&lt;a aria-label=&quot;Discord&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://discord.gg/uB8UTDSxK&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;
+&lt;path d=&quot;M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079-.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z&quot;&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/a&gt;
+&lt;a aria-label=&quot;GitHub&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://github.com/Axtrie&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;
+&lt;path d=&quot;M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z&quot;&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/a&gt;
+&lt;a aria-label=&quot;X&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://x.com/Axtchriss&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;
+&lt;path d=&quot;M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z&quot;&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/a&gt;
+&lt;a aria-label=&quot;Facebook&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://www.facebook.com/achannni&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;
+&lt;path d=&quot;M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z&quot;&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/a&gt;
+&lt;a aria-label=&quot;LinkedIn&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://www.linkedin.com/in/christian-violanda-451211453/&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;
+&lt;path d=&quot;M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z&quot;&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/a&gt;
+&lt;/div&gt;
+&lt;a class=&quot;bg-brandRed hover:bg-brandRedHover text-white font-bold text-xs tracking-widest uppercase px-5 py-2.5 transition-all shadow-sm active:scale-95 inline-block&quot; href=&quot;https://mail.google.com/mail/?view=cm&amp;amp;fs=1&amp;amp;to=christianviolanda23@gmail.com&amp;amp;su=Portfolio%20Inquiry&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;
+          CONNECT
+        &lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/header&gt;
+&lt;main class=&quot;projects-main relative flex-1 min-h-0 px-6 sm:px-10 lg:px-16 pb-4 flex items-center justify-center&quot;&gt;
+&lt;div class=&quot;projects-content relative z-10 max-w-7xl mx-auto&quot; id=&quot;projectsContent&quot;&gt;
+&lt;div class=&quot;projects-intro flex items-end justify-between gap-5 mb-6&quot;&gt;
+&lt;div&gt;
+&lt;div class=&quot;flex items-center gap-3 mb-3&quot;&gt;
+&lt;span class=&quot;w-8 h-[2px] bg-brandRed&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;text-[10px] font-bold tracking-[0.3em] uppercase text-charcoal/50&quot;&gt;
+              SELECTED WORKS
+            &lt;/span&gt;
+&lt;/div&gt;
+&lt;h1 class=&quot;projects-heading text-6xl sm:text-7xl lg:text-[90px] font-black tracking-[-.08em] leading-[.85] uppercase&quot;&gt;
+            MY &lt;span class=&quot;text-brandRed&quot;&gt;PROJECTS.&lt;/span&gt;
+&lt;/h1&gt;
+&lt;/div&gt;
+&lt;p class=&quot;hidden sm:block max-w-xs text-xs text-charcoal/55 leading-relaxed text-right&quot;&gt;
+          A collection of things I&#x27;ve built, designed, and explored through creativity and technology.
+        &lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;projects-layout&quot;&gt;
+&lt;div class=&quot;projects-left&quot;&gt;
+&lt;button class=&quot;project-card&quot; onclick=&quot;openProject(&#x27;void&#x27;)&quot; type=&quot;button&quot;&gt;
+&lt;div class=&quot;project-info&quot;&gt;
+&lt;span class=&quot;project-number&quot;&gt;01 / DEVELOPMENT&lt;/span&gt;
+&lt;h2&gt;VOID BATTLEGROUND&lt;/h2&gt;
+&lt;p&gt;
+                A fast-paced Roblox fighting game featuring combos,
+                blocks, dashes, movement, and finishers.
+              &lt;/p&gt;
+&lt;span class=&quot;project-type&quot;&gt;ROBLOX STUDIO&lt;/span&gt;
+&lt;/div&gt;
+&lt;/button&gt;
+&lt;button class=&quot;project-card&quot; onclick=&quot;openProject(&#x27;ediblefin&#x27;)&quot; type=&quot;button&quot;&gt;
+&lt;div class=&quot;project-info&quot;&gt;
+&lt;span class=&quot;project-number&quot;&gt;02 / APPLICATION&lt;/span&gt;
+&lt;h2&gt;EDIBLEFIN&lt;/h2&gt;
+&lt;p&gt;
+                An AI-driven fish identification system designed to
+                provide fish species and edibility awareness.
+              &lt;/p&gt;
+&lt;span class=&quot;project-type&quot;&gt;ARTIFICIAL INTELLIGENCE&lt;/span&gt;
+&lt;/div&gt;
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;div class=&quot;projects-right&quot;&gt;
+&lt;button class=&quot;project-card&quot; onclick=&quot;openProject(&#x27;w2e&#x27;)&quot; type=&quot;button&quot;&gt;
+&lt;div class=&quot;project-info&quot;&gt;
+&lt;span class=&quot;project-number&quot;&gt;03 / DESIGN&lt;/span&gt;
+&lt;h2&gt;W2E&lt;/h2&gt;
+&lt;p&gt;
+                A modern restaurant website with an elegant design,
+                menu showcase, and food images.
+              &lt;/p&gt;
+&lt;span class=&quot;project-type&quot;&gt;WEB DESIGN&lt;/span&gt;
+&lt;/div&gt;
+&lt;/button&gt;
+&lt;button class=&quot;project-card&quot; onclick=&quot;openProject(&#x27;portfolio&#x27;)&quot; type=&quot;button&quot;&gt;
+&lt;div class=&quot;project-info&quot;&gt;
+&lt;span class=&quot;project-number&quot;&gt;04 / PORTFOLIO&lt;/span&gt;
+&lt;h2&gt;MY PORTFOLIO&lt;/h2&gt;
+&lt;p&gt;
+                A personal website showcasing my skills, projects,
+                experience, and background as an IT student.
+              &lt;/p&gt;
+&lt;span class=&quot;project-type&quot;&gt;WEB DEVELOPMENT&lt;/span&gt;
+&lt;/div&gt;
+&lt;/button&gt;
+&lt;button class=&quot;project-card&quot; onclick=&quot;openProject(&#x27;facentry&#x27;)&quot; type=&quot;button&quot;&gt;
+&lt;div class=&quot;project-info&quot;&gt;
+&lt;span class=&quot;project-number&quot;&gt;05 / SYSTEM&lt;/span&gt;
+&lt;h2&gt;FACENTRY&lt;/h2&gt;
+&lt;p&gt;
+                A facial identification system that analyzes facial
+                features and matches them with registered face data.
+              &lt;/p&gt;
+&lt;span class=&quot;project-type&quot;&gt;FACE IDENTIFICATION&lt;/span&gt;
+&lt;/div&gt;
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;projects-footer flex items-center justify-between&quot;&gt;
+&lt;p class=&quot;text-[9px] sm:text-[10px] font-bold tracking-[0.2em] uppercase text-charcoal/40&quot;&gt;
+          IDEAS INTO REALITY.
+        &lt;/p&gt;
+&lt;a class=&quot;text-[10px] font-bold tracking-widest uppercase text-brandRed hover:text-charcoal transition-colors&quot; href=&quot;experience.html&quot;&gt;
+          MY EXPERIENCE ↗
+        &lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;relative z-10 max-w-7xl mx-auto&quot; id=&quot;projectDetails&quot;&gt;
+&lt;div class=&quot;detail-layout&quot;&gt;
+&lt;div class=&quot;detail-image&quot;&gt;
+&lt;img alt=&quot;Project preview&quot; id=&quot;detailImage&quot; src=&quot;&quot;/&gt;
+&lt;/div&gt;
+&lt;div class=&quot;detail-info&quot;&gt;
+&lt;span class=&quot;detail-category&quot; id=&quot;detailCategory&quot;&gt;&lt;/span&gt;
+&lt;h1 class=&quot;detail-title&quot; id=&quot;detailTitle&quot;&gt;&lt;/h1&gt;
+&lt;p class=&quot;detail-description&quot; id=&quot;detailDescription&quot;&gt;&lt;/p&gt;
+&lt;div class=&quot;detail-tech&quot;&gt;
+&lt;span class=&quot;detail-tech-label&quot;&gt;TOOLS / TECHNOLOGY&lt;/span&gt;
+&lt;p class=&quot;detail-tech-value&quot; id=&quot;detailTech&quot;&gt;&lt;/p&gt;
+&lt;/div&gt;
+&lt;button class=&quot;detail-back&quot; onclick=&quot;closeProject()&quot; type=&quot;button&quot;&gt;
+            ← BACK TO PROJECTS
+          &lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/main&gt;
+&lt;div class=&quot;profile-widget fixed bottom-6 right-6 z-40 max-w-xs sm:max-w-sm&quot;&gt;
+&lt;div class=&quot;bg-brandRed text-white p-3.5 shadow-2xl flex items-center space-x-4 border border-brandRedHover&quot;&gt;
+&lt;div class=&quot;w-12 h-12 flex-shrink-0 bg-black overflow-hidden border border-white/20&quot;&gt;
+&lt;img alt=&quot;AXTRIE&quot; class=&quot;w-full h-full object-cover&quot; src=&quot;images/red-a.jpg&quot;/&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex-grow flex items-center justify-between space-x-3&quot;&gt;
+&lt;div&gt;
+&lt;span class=&quot;block text-[9px] font-mono tracking-widest text-white/80 uppercase&quot;&gt;
+            PORTFOLIO
+          &lt;/span&gt;
+&lt;p class=&quot;text-xs font-black tracking-wider uppercase text-white leading-tight&quot;&gt;
+            PROJECT SHOWCASE
+          &lt;/p&gt;
+&lt;/div&gt;
+&lt;a class=&quot;bg-white text-brandRed hover:bg-charcoal hover:text-white font-extrabold text-[11px] tracking-widest uppercase px-4 py-2 transition-colors flex-shrink-0&quot; href=&quot;profile.html&quot;&gt;
+          BACK
+        &lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;script&gt;
+
+    const projects = {
+
+      void: {
+        title: &quot;VOID BATTLEGROUND&quot;,
+        category: &quot;01 / GAME DEVELOPMENT&quot;,
+        image: &quot;images/voidbattlegrounds.jpg&quot;,
+        description: &quot;Void Battlegrounds is a Roblox fighting game focused on fast-paced hand-to-hand combat. Players can battle other players using basic attacks, combos, blocking, dashing, and different movement mechanics. The game also features a finishing move that allows players to end fights in style. This project focuses on developing combat mechanics, gameplay systems, and user interface elements.&quot;,
+        tech: &quot;ROBLOX STUDIO · LUA · LUAU&quot;
+      },
+
+      ediblefin: {
+        title: &quot;EDIBLEFIN&quot;,
+        category: &quot;02 / ARTIFICIAL INTELLIGENCE&quot;,
+        image: &quot;images/ediblefin.png&quot;,
+        description: &quot;EdibleFin is an AI-driven fish identification system designed to recognize fish species through image recognition. The system aims to identify uploaded or captured fish images and provide information about the identified species, including whether the fish is classified as edible or non-edible. This project is currently under development as an academic capstone project.&quot;,
+        tech: &quot;KOTLIN · ANDROID STUDIO · PYTHON · CNN · FIREBASE&quot;
+      },
+
+      w2e: {
+        title: &quot;W2E&quot;,
+        category: &quot;03 / WEBSITE DESIGN&quot;,
+        image: &quot;images/project3.png&quot;,
+        description: &quot;W2E is a restaurant website designed to provide visitors with a modern and convenient browsing experience. It features an elegant interface, food photography, menu presentation, and essential restaurant information. The project focuses on creating an organized and visually appealing website.&quot;,
+        tech: &quot;HTML · CSS · JAVASCRIPT · TAILWIND CSS&quot;
+      },
+
+      portfolio: {
+        title: &quot;MY PORTFOLIO&quot;,
+        category: &quot;04 / PERSONAL PORTFOLIO&quot;,
+        image: &quot;images/project4.png&quot;,
+        description: &quot;This personal portfolio website showcases my skills, projects, experience, and background as an IT student. It was developed to present my work and demonstrate my abilities in web development, interface design, and programming. The website features a custom visual identity with a red, black, and white color scheme.&quot;,
+        tech: &quot;HTML · CSS · JAVASCRIPT · TAILWIND CSS&quot;
+      },
+
+      facentry: {
+        title: &quot;FACENTRY&quot;,
+        category: &quot;05 / SYSTEM DEVELOPMENT&quot;,
+        image: &quot;images/face.jpg&quot;,
+        description: &quot;Facentry is a facial identification system designed to recognize individuals through facial features using artificial intelligence. It captures or uploads a facial image, analyzes unique facial characteristics, and compares them with registered face data to identify a matching individual.&quot;,
+        tech: &quot;FACIAL RECOGNITION · ARTIFICIAL INTELLIGENCE&quot;
+      }
+
+    };
+
+    const projectsContent = document.getElementById(&quot;projectsContent&quot;);
+    const projectDetails = document.getElementById(&quot;projectDetails&quot;);
+
+    function openProject(projectId) {
+
+      const project = projects[projectId];
+
+      if (!project) return;
+
+      document.getElementById(&quot;detailImage&quot;).src = project.image;
+      document.getElementById(&quot;detailImage&quot;).alt = project.title;
+      document.getElementById(&quot;detailCategory&quot;).textContent = project.category;
+      document.getElementById(&quot;detailTitle&quot;).textContent = project.title;
+      document.getElementById(&quot;detailDescription&quot;).textContent = project.description;
+      document.getElementById(&quot;detailTech&quot;).textContent = project.tech;
+
+      projectsContent.classList.add(&quot;hidden&quot;);
+      projectDetails.classList.add(&quot;active&quot;);
+
+      window.scrollTo({
+        top: 0,
+        behavior: &quot;smooth&quot;
+      });
+
+    }
+
+    function closeProject() {
+
+      projectDetails.classList.remove(&quot;active&quot;);
+      projectsContent.classList.remove(&quot;hidden&quot;);
+
+      window.scrollTo({
+        top: 0,
+        behavior: &quot;smooth&quot;
+      });
+
+    }
+
+  &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;" hidden></iframe>
+<iframe class="page-frame" id="frame-experience" title="experience" data-page="experience" srcdoc="&lt;!DOCTYPE html&gt;
+
+&lt;!DOCTYPE html&gt;
+
+&lt;html class=&quot;page-experience&quot; lang=&quot;en&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;/&gt;
+&lt;meta content=&quot;width=device-width, initial-scale=1.0&quot; name=&quot;viewport&quot;/&gt;
+&lt;title&gt;AXTRIE — Experience&lt;/title&gt;
+&lt;link href=&quot;images/white-a.jpg&quot; rel=&quot;icon&quot; type=&quot;image/png&quot;/&gt;
+&lt;link href=&quot;images/white-a.jpg&quot; rel=&quot;apple-touch-icon&quot;/&gt;
+&lt;script src=&quot;https://cdn.tailwindcss.com&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;tailwind-config.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;script.js&quot;&gt;&lt;/script&gt;
+
+
+
+&lt;link href=&quot;styles.css&quot; rel=&quot;stylesheet&quot;/&gt;&lt;/head&gt;
+&lt;body class=&quot;bg-canvas text-charcoal font-sans antialiased selection:bg-brandRed selection:text-white&quot;&gt;
+&lt;header class=&quot;w-full border-b border-black/10 bg-canvas/80 backdrop-blur-md sticky top-0 z-50 transition-all&quot;&gt;
+&lt;div class=&quot;max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between&quot;&gt;
+&lt;div class=&quot;flex items-center space-x-3&quot;&gt;
+&lt;a class=&quot;block group&quot; href=&quot;index.html&quot;&gt;
+&lt;img alt=&quot;AXTRIE Logo&quot; class=&quot;h-9 w-auto object-contain transition-transform group-hover:scale-105&quot; src=&quot;images/home-logo.png&quot;/&gt;
+&lt;/a&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex items-center space-x-4 sm:space-x-6&quot;&gt;
+&lt;div class=&quot;flex items-center space-x-4 text-charcoal/70&quot;&gt;
+&lt;a aria-label=&quot;Discord&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://discord.gg/uB8UTDSxK&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;
+&lt;path d=&quot;M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z&quot;&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/a&gt;
+&lt;a aria-label=&quot;GitHub&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://github.com/Axtrie&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;
+&lt;path d=&quot;M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z&quot;&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/a&gt;
+&lt;a aria-label=&quot;X (Twitter)&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://x.com/Axtchriss&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;
+&lt;path d=&quot;M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z&quot;&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/a&gt;
+&lt;a aria-label=&quot;Facebook&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://www.facebook.com/achannni&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;
+&lt;path d=&quot;M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z&quot;&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/a&gt;
+&lt;a aria-label=&quot;LinkedIn&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://www.linkedin.com/in/christian-violanda-451211453/&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;
+&lt;path d=&quot;M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z&quot;&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/a&gt;
+&lt;/div&gt;
+&lt;a class=&quot;bg-brandRed hover:bg-brandRedHover text-white font-bold text-xs tracking-widest uppercase px-5 py-2.5 rounded-none transition-all shadow-sm active:scale-95 inline-block&quot; href=&quot;https://mail.google.com/mail/?view=cm&amp;amp;fs=1&amp;amp;to=christianviolanda23@gmail.com&amp;amp;su=Portfolio%20Inquiry&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;
+              CONNECT
+            &lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/header&gt;
+&lt;main class=&quot;experience-main relative px-6 sm:px-10 lg:px-16 py-16 sm:py-20&quot;&gt;
+&lt;div class=&quot;experience-content max-w-7xl mx-auto&quot;&gt;
+&lt;div class=&quot;grid lg:grid-cols-2 gap-12 lg:gap-20 items-end mb-16&quot;&gt;
+&lt;div&gt;
+&lt;div class=&quot;flex items-center gap-3 mb-5&quot;&gt;
+&lt;span class=&quot;w-8 h-[2px] bg-brandRed&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;text-[10px] font-bold tracking-[0.3em] uppercase text-charcoal/50&quot;&gt;
+              MY JOURNEY SO FAR
+            &lt;/span&gt;
+&lt;/div&gt;
+&lt;h1 class=&quot;experience-heading text-6xl sm:text-7xl lg:text-[100px] font-black tracking-[-.08em] leading-[.85] uppercase&quot;&gt;
+            MY &lt;span class=&quot;text-brandRed&quot;&gt;EXPERIENCE.&lt;/span&gt;
+&lt;/h1&gt;
+&lt;/div&gt;
+&lt;div class=&quot;lg:pb-2&quot;&gt;
+&lt;p class=&quot;text-sm sm:text-base leading-relaxed text-charcoal/60 max-w-lg&quot;&gt;
+            Every project and learning experience helps me grow as a developer. Here&#x27;s a look at my journey, the skills I&#x27;ve developed, and the things I&#x27;ve worked on.
+          &lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;grid lg:grid-cols-[1fr_1.1fr] gap-12 lg:gap-20&quot;&gt;
+&lt;div class=&quot;relative&quot;&gt;
+&lt;span class=&quot;text-[10px] font-bold tracking-[0.3em] uppercase text-brandRed&quot;&gt;
+            BACKGROUND
+          &lt;/span&gt;
+&lt;h2 class=&quot;text-3xl sm:text-4xl font-black uppercase tracking-tight mt-4 mb-6&quot;&gt;
+            LEARNING.&lt;br/&gt;
+            BUILDING.&lt;br/&gt;
+&lt;span class=&quot;text-brandRed&quot;&gt;IMPROVING.&lt;/span&gt;
+&lt;/h2&gt;
+&lt;p class=&quot;text-sm text-charcoal/60 leading-relaxed max-w-md&quot;&gt;
+            I&#x27;m continuously developing my knowledge in information technology through academic work, personal projects, and hands-on practice.
+          &lt;/p&gt;
+&lt;div class=&quot;mt-10 grid grid-cols-2 gap-3&quot;&gt;
+&lt;div class=&quot;border border-charcoal/10 p-5 bg-white/40&quot;&gt;
+&lt;span class=&quot;block text-3xl font-black text-brandRed&quot;&gt;01&lt;/span&gt;
+&lt;span class=&quot;block text-[10px] font-bold tracking-widest uppercase mt-2&quot;&gt;LEARN&lt;/span&gt;
+&lt;p class=&quot;text-xs text-charcoal/50 mt-2&quot;&gt;Building knowledge and understanding.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;border border-charcoal/10 p-5 bg-white/40&quot;&gt;
+&lt;span class=&quot;block text-3xl font-black text-brandRed&quot;&gt;02&lt;/span&gt;
+&lt;span class=&quot;block text-[10px] font-bold tracking-widest uppercase mt-2&quot;&gt;CREATE&lt;/span&gt;
+&lt;p class=&quot;text-xs text-charcoal/50 mt-2&quot;&gt;Turning ideas into real projects.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div&gt;
+&lt;div class=&quot;flex items-center justify-between mb-8&quot;&gt;
+&lt;span class=&quot;text-[10px] font-bold tracking-[0.3em] uppercase text-charcoal/50&quot;&gt;
+              EXPERIENCE TIMELINE
+            &lt;/span&gt;
+&lt;span class=&quot;text-[10px] font-bold tracking-widest text-brandRed uppercase&quot;&gt;
+              01 — 03
+            &lt;/span&gt;
+&lt;/div&gt;
+&lt;div class=&quot;relative pl-8&quot;&gt;
+&lt;div class=&quot;timeline-line absolute left-[7px] top-2 bottom-5 w-[2px]&quot;&gt;&lt;/div&gt;
+&lt;div class=&quot;relative mb-8&quot;&gt;
+&lt;span class=&quot;absolute -left-[31px] top-2 w-4 h-4 rounded-full bg-brandRed border-4 border-canvas&quot;&gt;&lt;/span&gt;
+&lt;div class=&quot;experience-card bg-white/70 border border-charcoal/10 p-6&quot;&gt;
+&lt;span class=&quot;text-[10px] font-bold tracking-[0.2em] uppercase text-brandRed&quot;&gt;
+                  CURRENT
+                &lt;/span&gt;
+&lt;h3 class=&quot;text-xl font-black uppercase mt-2&quot;&gt;
+                  BS INFORMATION TECHNOLOGY
+                &lt;/h3&gt;
+&lt;p class=&quot;text-xs font-semibold text-charcoal/50 mt-1&quot;&gt;
+                  CEBU EASTERN COLLEGE
+                &lt;/p&gt;
+&lt;p class=&quot;text-sm text-charcoal/60 leading-relaxed mt-4&quot;&gt;
+                  Developing technical knowledge and practical skills in programming, web development, system design, and information technology.
+                &lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;relative mb-8&quot;&gt;
+&lt;span class=&quot;absolute -left-[31px] top-2 w-4 h-4 rounded-full bg-charcoal/40 border-4 border-canvas&quot;&gt;&lt;/span&gt;
+&lt;div class=&quot;experience-card bg-white/70 border border-charcoal/10 p-6&quot;&gt;
+&lt;span class=&quot;text-[10px] font-bold tracking-[0.2em] uppercase text-charcoal/45&quot;&gt;
+                  PERSONAL DEVELOPMENT
+                &lt;/span&gt;
+&lt;h3 class=&quot;text-xl font-black uppercase mt-2&quot;&gt;
+                  WEB DEVELOPMENT
+                &lt;/h3&gt;
+&lt;p class=&quot;text-xs font-semibold text-charcoal/50 mt-1&quot;&gt;
+                  PERSONAL PRACTICE
+                &lt;/p&gt;
+&lt;p class=&quot;text-sm text-charcoal/60 leading-relaxed mt-4&quot;&gt;
+                  Practicing HTML, CSS, JavaScript, and Tailwind CSS while creating and improving personal website projects.
+                &lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;relative&quot;&gt;
+&lt;span class=&quot;absolute -left-[31px] top-2 w-4 h-4 rounded-full bg-charcoal/40 border-4 border-canvas&quot;&gt;&lt;/span&gt;
+&lt;div class=&quot;experience-card bg-white/70 border border-charcoal/10 p-6&quot;&gt;
+&lt;span class=&quot;text-[10px] font-bold tracking-[0.2em] uppercase text-charcoal/45&quot;&gt;
+                  PROJECT EXPERIENCE
+                &lt;/span&gt;
+&lt;h3 class=&quot;text-xl font-black uppercase mt-2&quot;&gt;
+                  SYSTEM DEVELOPMENT
+                &lt;/h3&gt;
+&lt;p class=&quot;text-xs font-semibold text-charcoal/50 mt-1&quot;&gt;
+                  ACADEMIC PROJECTS
+                &lt;/p&gt;
+&lt;p class=&quot;text-sm text-charcoal/60 leading-relaxed mt-4&quot;&gt;
+                  Exploring application development, user interface design, and AI-based system concepts through academic projects.
+                &lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;mt-16 pt-6 border-t border-charcoal/15 flex items-center justify-between gap-4&quot;&gt;
+&lt;p class=&quot;text-[9px] sm:text-[10px] font-bold tracking-[0.2em] uppercase text-charcoal/40&quot;&gt;
+          ALWAYS LEARNING. ALWAYS BUILDING.
+        &lt;/p&gt;
+&lt;a class=&quot;text-[10px] font-bold tracking-widest uppercase text-brandRed hover:text-charcoal transition-colors&quot; href=&quot;contact.html&quot;&gt;
+          GET IN TOUCH ↗
+        &lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/main&gt;
+&lt;div class=&quot;profile-widget fixed bottom-6 right-6 z-40 max-w-xs sm:max-w-sm&quot;&gt;
+&lt;div class=&quot;bg-brandRed text-white p-3.5 shadow-2xl flex items-center space-x-4 border border-brandRedHover&quot;&gt;
+&lt;div class=&quot;w-12 h-12 flex-shrink-0 bg-black overflow-hidden border border-white/20&quot;&gt;
+&lt;img alt=&quot;AXTRIE&quot; class=&quot;w-full h-full object-cover&quot; src=&quot;images/red-a.jpg&quot;/&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex-grow flex items-center justify-between space-x-3&quot;&gt;
+&lt;div&gt;
+&lt;span class=&quot;block text-[9px] font-mono tracking-widest text-white/80 uppercase&quot;&gt;
+            PORTFOLIO
+          &lt;/span&gt;
+&lt;p class=&quot;text-xs font-black tracking-wider uppercase text-white leading-tight&quot;&gt;
+            MY EXPERIENCE
+          &lt;/p&gt;
+&lt;/div&gt;
+&lt;a class=&quot;bg-white text-brandRed hover:bg-charcoal hover:text-white font-extrabold text-[11px] tracking-widest uppercase px-4 py-2 transition-colors flex-shrink-0&quot; href=&quot;profile.html&quot;&gt;
+          BACK
+        &lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+" hidden></iframe>
+<iframe class="page-frame" id="frame-skills" title="skills" data-page="skills" srcdoc="&lt;!DOCTYPE html&gt;
+&lt;!DOCTYPE html&gt;
+
+&lt;html class=&quot;page-skills&quot; lang=&quot;en&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;/&gt;
+&lt;meta content=&quot;width=device-width, initial-scale=1.0&quot; name=&quot;viewport&quot;/&gt;
+&lt;title&gt;AXTRIE — Skills&lt;/title&gt;
+&lt;link href=&quot;images/white-a.jpg&quot; rel=&quot;icon&quot; type=&quot;image/png&quot;/&gt;
+&lt;link href=&quot;images/white-a.jpg&quot; rel=&quot;apple-touch-icon&quot;/&gt;
+&lt;script src=&quot;https://cdn.tailwindcss.com&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;tailwind-config.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;script.js&quot;&gt;&lt;/script&gt;
+
+
+&lt;link href=&quot;https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css&quot; rel=&quot;stylesheet&quot;/&gt;
+
+&lt;link href=&quot;styles.css&quot; rel=&quot;stylesheet&quot;/&gt;&lt;/head&gt;
+&lt;body class=&quot;bg-canvas text-charcoal font-sans h-screen flex flex-col overflow-hidden antialiased selection:bg-brandRed selection:text-white&quot;&gt;
+&lt;header class=&quot;w-full border-b border-black/10 bg-canvas/80 backdrop-blur-md sticky top-0 z-50 transition-all&quot;&gt;
+&lt;div class=&quot;max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between&quot;&gt;
+&lt;div class=&quot;flex items-center space-x-3&quot;&gt;
+&lt;a class=&quot;block group&quot; href=&quot;index.html&quot;&gt;
+&lt;img alt=&quot;AXTRIE Logo&quot; class=&quot;h-9 w-auto object-contain transition-transform group-hover:scale-105&quot; src=&quot;images/home-logo.png&quot;/&gt;
+&lt;/a&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex items-center space-x-4 sm:space-x-6&quot;&gt;
+&lt;div class=&quot;header-socials flex items-center space-x-4 text-charcoal/70&quot;&gt;
+&lt;a aria-label=&quot;Discord&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://discord.gg/uB8UTDSxK&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;
+&lt;path d=&quot;M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z&quot;&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/a&gt;
+&lt;a aria-label=&quot;GitHub&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://github.com/Axtrie&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;
+&lt;path d=&quot;M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z&quot;&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/a&gt;
+&lt;a aria-label=&quot;X (Twitter)&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://x.com/Axtchriss&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;
+&lt;path d=&quot;M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z&quot;&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/a&gt;
+&lt;a aria-label=&quot;Facebook&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://www.facebook.com/achannni&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;
+&lt;path d=&quot;M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z&quot;&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/a&gt;
+&lt;a aria-label=&quot;LinkedIn&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://www.linkedin.com/in/christian-violanda-451211453/&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;
+&lt;path d=&quot;M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z&quot;&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/a&gt;
+&lt;/div&gt;
+&lt;a class=&quot;bg-brandRed hover:bg-brandRedHover text-white font-bold text-xs tracking-widest uppercase px-5 py-2.5 rounded-none transition-all shadow-sm active:scale-95 inline-block&quot; href=&quot;https://mail.google.com/mail/?view=cm&amp;amp;fs=1&amp;amp;to=christianviolanda23@gmail.com&amp;amp;su=Portfolio%20Inquiry&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;
+          CONNECT
+        &lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/header&gt;
+&lt;main class=&quot;skills-main relative flex-1 min-h-0 px-6 sm:px-10 lg:px-16 flex items-center justify-center&quot;&gt;
+&lt;div class=&quot;skills-decoration&quot;&gt;SK&lt;/div&gt;
+&lt;div class=&quot;skills-content relative z-10 w-full max-w-7xl mx-auto&quot;&gt;
+&lt;div class=&quot;skills-intro flex flex-col sm:flex-row sm:items-end justify-between gap-5&quot;&gt;
+&lt;div&gt;
+&lt;div class=&quot;flex items-center gap-3 mb-5&quot;&gt;
+&lt;span class=&quot;w-8 h-[2px] bg-brandRed&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;text-[10px] font-bold tracking-[0.3em] uppercase text-charcoal/50&quot;&gt;
+              MY TECHNICAL TOOLKIT
+            &lt;/span&gt;
+&lt;/div&gt;
+&lt;h1 class=&quot;skills-heading text-6xl sm:text-7xl lg:text-[100px] font-black tracking-[-.08em] leading-[.85] uppercase&quot;&gt;
+            MY &lt;span class=&quot;text-brandRed&quot;&gt;SKILLS.&lt;/span&gt;
+&lt;/h1&gt;
+&lt;/div&gt;
+&lt;div class=&quot;max-w-xs sm:text-right&quot;&gt;
+&lt;p class=&quot;text-[10px] font-bold tracking-[0.25em] uppercase text-brandRed mb-2&quot;&gt;
+            LEARNING BY BUILDING
+          &lt;/p&gt;
+&lt;p class=&quot;text-xs text-charcoal/60 leading-relaxed&quot;&gt;
+            Technologies and creative skills I explore and apply while building digital experiences and personal projects.
+          &lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;skills-grid&quot;&gt;
+&lt;div class=&quot;skill-card&quot;&gt;
+&lt;div class=&quot;flex justify-between items-center mb-5&quot;&gt;
+&lt;span class=&quot;skill-number font-mono&quot;&gt;01 / FRONTEND&lt;/span&gt;
+&lt;div class=&quot;skill-icons&quot;&gt;
+&lt;div class=&quot;skill-icon&quot;&gt;&lt;i class=&quot;devicon-html5-plain colored&quot;&gt;&lt;/i&gt;&lt;/div&gt;
+&lt;div class=&quot;skill-icon&quot;&gt;&lt;i class=&quot;devicon-css3-plain colored&quot;&gt;&lt;/i&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;h2 class=&quot;text-base font-black uppercase tracking-tight mb-2&quot;&gt;HTML &amp;amp; CSS&lt;/h2&gt;
+&lt;p class=&quot;text-xs text-charcoal/55 leading-relaxed&quot;&gt;Building structured layouts and responsive web interfaces.&lt;/p&gt;
+&lt;div class=&quot;category-label&quot;&gt;Web Development&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;skill-card&quot;&gt;
+&lt;div class=&quot;flex justify-between items-center mb-5&quot;&gt;
+&lt;span class=&quot;skill-number font-mono&quot;&gt;02 / FRONTEND&lt;/span&gt;
+&lt;div class=&quot;skill-icons&quot;&gt;
+&lt;div class=&quot;skill-icon&quot;&gt;&lt;i class=&quot;devicon-javascript-plain colored&quot;&gt;&lt;/i&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;h2 class=&quot;text-base font-black uppercase tracking-tight mb-2&quot;&gt;JAVASCRIPT&lt;/h2&gt;
+&lt;p class=&quot;text-xs text-charcoal/55 leading-relaxed&quot;&gt;Creating interactive elements and dynamic website functionality.&lt;/p&gt;
+&lt;div class=&quot;category-label&quot;&gt;Programming&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;skill-card&quot;&gt;
+&lt;div class=&quot;flex justify-between items-center mb-5&quot;&gt;
+&lt;span class=&quot;skill-number font-mono&quot;&gt;03 / FRAMEWORK&lt;/span&gt;
+&lt;div class=&quot;skill-icons&quot;&gt;
+&lt;div class=&quot;skill-icon&quot;&gt;&lt;i class=&quot;devicon-tailwindcss-original colored&quot;&gt;&lt;/i&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;h2 class=&quot;text-base font-black uppercase tracking-tight mb-2&quot;&gt;TAILWIND CSS&lt;/h2&gt;
+&lt;p class=&quot;text-xs text-charcoal/55 leading-relaxed&quot;&gt;Styling modern layouts using utility-first CSS classes.&lt;/p&gt;
+&lt;div class=&quot;category-label&quot;&gt;Web Development&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;skill-card&quot;&gt;
+&lt;div class=&quot;flex justify-between items-center mb-5&quot;&gt;
+&lt;span class=&quot;skill-number font-mono&quot;&gt;04 / MOBILE&lt;/span&gt;
+&lt;div class=&quot;skill-icons&quot;&gt;
+&lt;div class=&quot;skill-icon&quot;&gt;&lt;i class=&quot;devicon-kotlin-plain colored&quot;&gt;&lt;/i&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;h2 class=&quot;text-base font-black uppercase tracking-tight mb-2&quot;&gt;KOTLIN&lt;/h2&gt;
+&lt;p class=&quot;text-xs text-charcoal/55 leading-relaxed&quot;&gt;Exploring Android application development with Jetpack Compose.&lt;/p&gt;
+&lt;div class=&quot;category-label&quot;&gt;App Development&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;skill-card&quot;&gt;
+&lt;div class=&quot;flex justify-between items-center mb-5&quot;&gt;
+&lt;span class=&quot;skill-number font-mono&quot;&gt;05 / DESIGN&lt;/span&gt;
+&lt;div class=&quot;skill-icons&quot;&gt;
+&lt;div class=&quot;skill-icon&quot;&gt;&lt;i class=&quot;devicon-figma-plain colored&quot;&gt;&lt;/i&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;h2 class=&quot;text-base font-black uppercase tracking-tight mb-2&quot;&gt;UI / UX DESIGN&lt;/h2&gt;
+&lt;p class=&quot;text-xs text-charcoal/55 leading-relaxed&quot;&gt;Designing intuitive interfaces with attention to usability and detail.&lt;/p&gt;
+&lt;div class=&quot;category-label&quot;&gt;Creative Design&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;skill-card&quot;&gt;
+&lt;div class=&quot;flex justify-between items-center mb-5&quot;&gt;
+&lt;span class=&quot;skill-number font-mono&quot;&gt;06 / DESIGN&lt;/span&gt;
+&lt;div class=&quot;skill-icons&quot;&gt;
+&lt;div class=&quot;skill-icon&quot;&gt;&lt;i class=&quot;devicon-photoshop-plain colored&quot;&gt;&lt;/i&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;h2 class=&quot;text-base font-black uppercase tracking-tight mb-2&quot;&gt;GRAPHIC DESIGN&lt;/h2&gt;
+&lt;p class=&quot;text-xs text-charcoal/55 leading-relaxed&quot;&gt;Creating visual compositions, graphics, and digital branding.&lt;/p&gt;
+&lt;div class=&quot;category-label&quot;&gt;Creative Design&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;skill-card&quot;&gt;
+&lt;div class=&quot;flex justify-between items-center mb-5&quot;&gt;
+&lt;span class=&quot;skill-number font-mono&quot;&gt;07 / TOOLS&lt;/span&gt;
+&lt;div class=&quot;skill-icons&quot;&gt;
+&lt;div class=&quot;skill-icon&quot;&gt;&lt;i class=&quot;devicon-git-plain colored&quot;&gt;&lt;/i&gt;&lt;/div&gt;
+&lt;div class=&quot;skill-icon&quot;&gt;&lt;i class=&quot;devicon-github-original&quot;&gt;&lt;/i&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;h2 class=&quot;text-base font-black uppercase tracking-tight mb-2&quot;&gt;GIT &amp;amp; GITHUB&lt;/h2&gt;
+&lt;p class=&quot;text-xs text-charcoal/55 leading-relaxed&quot;&gt;Tracking code changes and managing project repositories.&lt;/p&gt;
+&lt;div class=&quot;category-label&quot;&gt;Development Tools&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;skill-card&quot;&gt;
+&lt;div class=&quot;flex justify-between items-center mb-5&quot;&gt;
+&lt;span class=&quot;skill-number font-mono&quot;&gt;08 / THINKING&lt;/span&gt;
+&lt;div class=&quot;skill-icons&quot;&gt;
+&lt;div class=&quot;skill-icon&quot;&gt;&lt;i class=&quot;devicon-python-plain colored&quot;&gt;&lt;/i&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;h2 class=&quot;text-base font-black uppercase tracking-tight mb-2&quot;&gt;PROBLEM SOLVING&lt;/h2&gt;
+&lt;p class=&quot;text-xs text-charcoal/55 leading-relaxed&quot;&gt;Analyzing challenges and developing practical solutions.&lt;/p&gt;
+&lt;div class=&quot;category-label&quot;&gt;Core Skills&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;skills-bottom flex items-center justify-between border-t border-charcoal/15&quot;&gt;
+&lt;p class=&quot;text-[9px] sm:text-[10px] font-bold tracking-[0.2em] uppercase text-charcoal/40&quot;&gt;
+          ALWAYS LEARNING. ALWAYS IMPROVING.
+        &lt;/p&gt;
+&lt;a class=&quot;text-[10px] font-bold tracking-widest uppercase text-brandRed hover:text-charcoal transition-colors&quot; href=&quot;projects.html&quot;&gt;
+          VIEW MY PROJECTS ↗
+        &lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/main&gt;
+&lt;div class=&quot;profile-widget fixed bottom-6 right-6 z-40 max-w-xs sm:max-w-sm&quot;&gt;
+&lt;div class=&quot;bg-brandRed text-white p-3.5 shadow-2xl flex items-center space-x-4 border border-brandRedHover&quot;&gt;
+&lt;div class=&quot;w-12 h-12 flex-shrink-0 bg-black overflow-hidden border border-white/20&quot;&gt;
+&lt;img alt=&quot;AXTRIE&quot; class=&quot;w-full h-full object-cover&quot; src=&quot;images/red-a.jpg&quot;/&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex-grow flex items-center justify-between space-x-3&quot;&gt;
+&lt;div&gt;
+&lt;span class=&quot;block text-[9px] font-mono tracking-widest text-white/80 uppercase&quot;&gt;
+            PORTFOLIO
+          &lt;/span&gt;
+&lt;p class=&quot;text-xs font-black tracking-wider uppercase text-white leading-tight&quot;&gt;
+            SKILLS &amp;amp; EXPERTISE
+          &lt;/p&gt;
+&lt;/div&gt;
+&lt;a class=&quot;bg-white text-brandRed hover:bg-charcoal hover:text-white font-extrabold text-[11px] tracking-widest uppercase px-4 py-2 transition-colors flex-shrink-0&quot; href=&quot;profile.html&quot;&gt;
+          BACK
+        &lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;" hidden></iframe>
+<iframe class="page-frame" id="frame-contact" title="contact" data-page="contact" srcdoc="&lt;!DOCTYPE html&gt;
+
+&lt;!DOCTYPE html&gt;
+
+&lt;html class=&quot;page-contact&quot; lang=&quot;en&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;/&gt;
+&lt;meta content=&quot;width=device-width, initial-scale=1.0&quot; name=&quot;viewport&quot;/&gt;
+&lt;title&gt;AXTRIE — Contact&lt;/title&gt;
+&lt;link href=&quot;images/white-a.jpg&quot; rel=&quot;icon&quot; type=&quot;image/png&quot;/&gt;
+&lt;link href=&quot;images/white-a.jpg&quot; rel=&quot;apple-touch-icon&quot;/&gt;
+&lt;script src=&quot;https://cdn.tailwindcss.com&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;tailwind-config.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;script.js&quot;&gt;&lt;/script&gt;
+
+
+
+&lt;link href=&quot;styles.css&quot; rel=&quot;stylesheet&quot;/&gt;&lt;/head&gt;
+&lt;body class=&quot;bg-canvas text-charcoal font-sans antialiased selection:bg-brandRed selection:text-white&quot;&gt;
+&lt;header class=&quot;w-full border-b border-black/10 bg-canvas/80 backdrop-blur-md sticky top-0 z-50&quot;&gt;
+&lt;div class=&quot;max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between&quot;&gt;
+&lt;a class=&quot;block group&quot; href=&quot;index.html&quot;&gt;
+&lt;img alt=&quot;AXTRIE Logo&quot; class=&quot;h-9 w-auto object-contain transition-transform group-hover:scale-105&quot; src=&quot;images/home-logo.png&quot;/&gt;
+&lt;/a&gt;
+&lt;div class=&quot;flex items-center space-x-4 sm:space-x-6&quot;&gt;
+&lt;div class=&quot;header-socials flex items-center space-x-4 text-charcoal/70&quot;&gt;
+&lt;a aria-label=&quot;Discord&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://discord.gg/uB8UTDSxK&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;
+&lt;path d=&quot;M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z&quot;&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/a&gt;
+&lt;a aria-label=&quot;GitHub&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://github.com/Axtrie&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;
+&lt;path d=&quot;M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z&quot;&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/a&gt;
+&lt;a aria-label=&quot;X&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://x.com/Axtchriss&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;
+&lt;path d=&quot;M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z&quot;&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/a&gt;
+&lt;a aria-label=&quot;Facebook&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://www.facebook.com/achannni&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;
+&lt;path d=&quot;M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z&quot;&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/a&gt;
+&lt;a aria-label=&quot;LinkedIn&quot; class=&quot;hover:text-brandRed transition-colors&quot; href=&quot;https://www.linkedin.com/in/christian-violanda-451211453/&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;
+&lt;svg class=&quot;w-4 h-4 fill-current&quot; viewbox=&quot;0 0 24 24&quot;&gt;
+&lt;path d=&quot;M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z&quot;&gt;&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/a&gt;
+&lt;/div&gt;
+&lt;a class=&quot;bg-brandRed hover:bg-brandRedHover text-white font-bold text-xs tracking-widest uppercase px-5 py-2.5 rounded-none transition-all shadow-sm active:scale-95 inline-block&quot; href=&quot;https://mail.google.com/mail/?view=cm&amp;amp;fs=1&amp;amp;to=christianviolanda23@gmail.com&amp;amp;su=Portfolio%20Inquiry&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;
+          CONNECT
+        &lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/header&gt;
+&lt;main class=&quot;contact-main relative px-6 sm:px-10 lg:px-16 flex items-center&quot;&gt;
+&lt;div class=&quot;contact-content relative z-10 max-w-7xl w-full mx-auto&quot;&gt;
+&lt;div class=&quot;grid lg:grid-cols-2 gap-14 lg:gap-24 items-center&quot;&gt;
+&lt;div&gt;
+&lt;div class=&quot;flex items-center gap-3 mb-5&quot;&gt;
+&lt;span class=&quot;w-8 h-[2px] bg-brandRed&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;text-[10px] font-bold tracking-[0.3em] uppercase text-charcoal/50&quot;&gt;
+              LET&#x27;S CONNECT
+            &lt;/span&gt;
+&lt;/div&gt;
+&lt;h1 class=&quot;contact-heading text-7xl sm:text-8xl lg:text-[120px] font-black tracking-[-.09em] leading-[.82] uppercase&quot;&gt;
+            GET IN&lt;br/&gt;
+&lt;span class=&quot;text-brandRed&quot;&gt;TOUCH.&lt;/span&gt;
+&lt;/h1&gt;
+&lt;p class=&quot;max-w-md text-sm sm:text-base leading-relaxed text-charcoal/60 mt-8&quot;&gt;
+            Have a project idea, collaboration, or just want to say hello? Feel free to reach out. I&#x27;m always open to connecting with new people and exploring opportunities.
+          &lt;/p&gt;
+&lt;a class=&quot;inline-flex items-center gap-4 mt-9 bg-brandRed hover:bg-charcoal text-white px-7 py-4 transition-all group&quot; href=&quot;https://mail.google.com/mail/?view=cm&amp;amp;fs=1&amp;amp;to=christianviolanda23@gmail.com&amp;amp;su=Portfolio%20Inquiry&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;
+&lt;span class=&quot;text-xs font-extrabold tracking-[0.2em] uppercase&quot;&gt;
+              SEND ME AN EMAIL
+            &lt;/span&gt;
+&lt;span class=&quot;text-xl transition-transform group-hover:translate-x-1&quot;&gt;↗&lt;/span&gt;
+&lt;/a&gt;
+&lt;/div&gt;
+&lt;div class=&quot;space-y-4&quot;&gt;
+&lt;div class=&quot;contact-card border border-charcoal/10 bg-white/50&quot;&gt;
+&lt;div class=&quot;flex items-center justify-between mb-6&quot;&gt;
+&lt;span class=&quot;text-[10px] font-bold tracking-[0.25em] uppercase text-charcoal/45&quot;&gt;
+                DIRECT CONTACT
+              &lt;/span&gt;
+&lt;span class=&quot;text-brandRed text-xl&quot;&gt;01&lt;/span&gt;
+&lt;/div&gt;
+&lt;p class=&quot;text-[10px] font-bold tracking-widest uppercase text-charcoal/45 mb-2&quot;&gt;
+              EMAIL ADDRESS
+            &lt;/p&gt;
+&lt;a class=&quot;contact-link text-lg sm:text-2xl font-black tracking-tight break-all&quot; href=&quot;mailto:christianviolanda23@gmail.com&quot;&gt;
+              christianviolanda23@gmail.com
+            &lt;/a&gt;
+&lt;/div&gt;
+&lt;div class=&quot;contact-card border border-charcoal/10 bg-white/50&quot;&gt;
+&lt;div class=&quot;flex items-center justify-between mb-6&quot;&gt;
+&lt;span class=&quot;text-[10px] font-bold tracking-[0.25em] uppercase text-charcoal/45&quot;&gt;
+                FIND ME ONLINE
+              &lt;/span&gt;
+&lt;span class=&quot;text-brandRed text-xl&quot;&gt;02&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class=&quot;grid grid-cols-2 gap-y-5 gap-x-6&quot;&gt;
+&lt;a class=&quot;contact-link flex items-center justify-between text-sm font-bold uppercase tracking-wider&quot; href=&quot;https://github.com/Axtrie&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;
+                GitHub &lt;span&gt;↗&lt;/span&gt;
+&lt;/a&gt;
+&lt;a class=&quot;contact-link flex items-center justify-between text-sm font-bold uppercase tracking-wider&quot; href=&quot;https://x.com/Axtchriss&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;
+                X / Twitter &lt;span&gt;↗&lt;/span&gt;
+&lt;/a&gt;
+&lt;a class=&quot;contact-link flex items-center justify-between text-sm font-bold uppercase tracking-wider&quot; href=&quot;https://www.facebook.com/achannni&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;
+                Facebook &lt;span&gt;↗&lt;/span&gt;
+&lt;/a&gt;
+&lt;a class=&quot;contact-link flex items-center justify-between text-sm font-bold uppercase tracking-wider&quot; href=&quot;https://www.linkedin.com/in/christian-violanda-451211453/&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;
+                LinkedIn &lt;span&gt;↗&lt;/span&gt;
+&lt;/a&gt;
+&lt;a class=&quot;contact-link flex items-center justify-between text-sm font-bold uppercase tracking-wider&quot; href=&quot;https://discord.gg/uB8UTDSxK&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;
+                Discord &lt;span&gt;↗&lt;/span&gt;
+&lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;contact-card bg-charcoal text-white&quot;&gt;
+&lt;span class=&quot;text-[10px] font-bold tracking-[0.25em] uppercase text-white/45&quot;&gt;
+              OPEN TO OPPORTUNITIES
+            &lt;/span&gt;
+&lt;h2 class=&quot;text-2xl sm:text-3xl font-black uppercase tracking-tight mt-3&quot;&gt;
+              LET&#x27;S CREATE&lt;br/&gt;
+              SOMETHING &lt;span class=&quot;text-brandRed&quot;&gt;GREAT.&lt;/span&gt;
+&lt;/h2&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/main&gt;
+&lt;div class=&quot;profile-widget fixed bottom-6 right-6 z-40 max-w-xs sm:max-w-sm&quot;&gt;
+&lt;div class=&quot;bg-brandRed text-white p-3.5 shadow-2xl flex items-center space-x-4 border border-brandRedHover&quot;&gt;
+&lt;div class=&quot;w-12 h-12 flex-shrink-0 bg-black overflow-hidden border border-white/20&quot;&gt;
+&lt;img alt=&quot;AXTRIE&quot; class=&quot;w-full h-full object-cover&quot; src=&quot;images/red-a.jpg&quot;/&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex-grow flex items-center justify-between space-x-3&quot;&gt;
+&lt;div&gt;
+&lt;span class=&quot;block text-[9px] font-mono tracking-widest text-white/80 uppercase&quot;&gt;
+            PORTFOLIO
+          &lt;/span&gt;
+&lt;p class=&quot;text-xs font-black tracking-wider uppercase text-white leading-tight&quot;&gt;
+            GET IN TOUCH
+          &lt;/p&gt;
+&lt;/div&gt;
+&lt;a class=&quot;bg-white text-brandRed hover:bg-charcoal hover:text-white font-extrabold text-[11px] tracking-widest uppercase px-4 py-2 transition-colors flex-shrink-0&quot; href=&quot;profile.html&quot;&gt;
+          BACK
+        &lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;" hidden></iframe>
+<script>
+(function () {
+  const frames = Array.from(document.querySelectorAll(".page-frame"));
+  function showPage(page) {
+    const target = frames.find(frame => frame.dataset.page === page);
+    if (!target) return;
+    frames.forEach(frame => {
+      frame.hidden = frame !== target;
+    });
+    document.title = target.title === "index" ? "AXTRIE — Web3 Landing Page" : "AXTRIE — " + target.title;
+  }
+  function attachNavigation(frame) {
+    try {
+      const doc = frame.contentDocument;
+      if (!doc || doc.documentElement.dataset.navigationReady) return;
+      doc.documentElement.dataset.navigationReady = "true";
+      doc.addEventListener("click", function (event) {
+        const link = event.target.closest("a[href]");
+        if (!link) return;
+        const match = link.getAttribute("href").match(/^(index|profile|about-me|projects|experience|skills|contact)\.html(?:#.*)?$/);
+        if (match) {
+          event.preventDefault();
+          showPage(match[1]);
+        }
+      });
+    } catch (error) {}
+  }
+  frames.forEach(frame => {
+    frame.addEventListener("load", () => attachNavigation(frame));
+    if (frame.contentDocument && frame.contentDocument.readyState === "complete") attachNavigation(frame);
+  });
+})();
+</script>
+</body>
+</html>

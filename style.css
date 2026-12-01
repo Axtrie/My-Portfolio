@@ -1,7 +1,0 @@
-.profile-img {
-    filter: grayscale(100%);
-  }
-  
-  .profile-card:hover .profile-img {
-    filter: grayscale(0%);
-  }
